@@ -1,0 +1,56 @@
+* 
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body 
+{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.background 
+{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.back,
+.tolongline 
+{
+    position: absolute;
+    display: block;
+    z-index: 1;
+}
+
+.back img,
+.tolongline img 
+{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.back 
+{
+    left: 2.3%;
+    top: 0%;
+    width: 5%;
+    height: 24%;
+}
+
+.tolongline 
+{
+    left: 92.5%;
+    top: 0%;
+    width: 5%;
+    height: 24%;
+}
